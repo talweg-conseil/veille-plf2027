@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-11-30T21:41:04+00:00",
+ "genere_le": "2026-12-02T06:08:04+00:00",
  "textes": [
   "PLF 2027",
   "PLFSS 2027"
  ],
- "nb": 182,
+ "nb": 184,
  "amendements": [
   {
    "uid": "AMANR5L17PO59048B3210P1D1N000136",
@@ -6148,6 +6148,72 @@
    "notion_proprietes": "{\"title\": {\"title\": [{\"text\": {\"content\": \"Sénat · II-433 · Article 58 (crédits de la mission) (État B)\"}}]}, \"cKIo\": {\"rich_text\": [{\"text\": {\"content\": \"SENAT-2026-2027-155-II-433\"}}]}, \"V|zK\": {\"rich_text\": [{\"text\": {\"content\": \"II-433\"}}]}, \"LYp=\": {\"select\": {\"name\": \"Séance publique\"}}, \"<>Iq\": {\"rich_text\": [{\"text\": {\"content\": \"Article 58 (crédits de la mission) (État B)\"}}]}, \"_\\\\gF\": {\"rich_text\": [{\"text\": {\"content\": \"M. PLA (groupe Socialiste, Écologiste et Républicain)\"}}]}, \"vmP_\": {\"multi_select\": [{\"name\": \"JEI\"}]}, \"Dht]\": {\"select\": {\"name\": \"Exposé seul\"}}, \"rZHo\": {\"select\": {\"name\": \"En discussion\"}}, \"kP^I\": {\"url\": \"https://www.senat.fr/amendements/2026-2027/155/Amdt_II-433.html\"}, \"?agS\": {\"rich_text\": [{\"text\": {\"content\": \"II-433\"}}]}, \"}MM@\": {\"rich_text\": [{\"text\": {\"content\": \"\"}}]}, \"kLqF\": {\"select\": {\"name\": \"PLF 2027\"}}, \"o>L;\": {\"select\": {\"name\": \"Sénat\"}}, \"OhVI\": {\"select\": {\"name\": \"1re lecture\"}}, \"iPRZ\": {\"date\": {\"start\": \"2026-11-25\"}}}",
    "empreinte": "e934aad36c35971e7d7f0b4a73dec9c6",
    "derniere_modif": "2026-11-27"
+  },
+  {
+   "uid": "SENAT-2026-2027-155-II-1822",
+   "texte": "PLF 2027",
+   "assemblee": "Sénat",
+   "lecture": "1re lecture",
+   "num_texte": "155",
+   "titre": "Sénat · II-1822 · Article 58 (crédits de la mission) (État B)",
+   "numero": "II-1822",
+   "instance": "Séance publique",
+   "article": "Article 58 (crédits de la mission) (État B)",
+   "auteurs": "M. BRAVI",
+   "groupe": null,
+   "dispositifs": [
+    "CIR"
+   ],
+   "portee": "Exposé seul",
+   "sort": "En discussion",
+   "date_depot": "2026-11-28",
+   "lien": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1822.html",
+   "dispositif_blocs": [
+    "Modifier ainsi les crédits des programmes :\n(en euros)\nProgrammes\nAutorisations d’engagement\nCrédits de paiement\n\n+\n-\n+\n-\nImmigration et asile\n\nIntégration et accès à la nationalité française\n\n 36 094 959\n\n36 088 469 \nTOTAL\n\n 36 094 959 \n36 088 469 \nSOLDE\n - 36 094 959 \n - 36 088 469"
+   ],
+   "expose_blocs": [
+    "Le présent amendement prévoit de minorer d’un montant de 36 094 959 euros en autorisations d’engagement, et de 36 088 469 euros en crédits de paiement, l’action n° 11 : « Accueil des étrangers primo arrivants » ainsi que pour l’action n° 12 : « Intégration des étrangers primo‑arrivants » du programme n° 104 : « Intégration et accès à la nationalité française ».\nSelon l’indicateur 1.2, la part de signataires du contrat d’intégration républicaine ayant déclaré rechercher un emploi lors du premier entretien à l’OFII, inscrits à France Travail la même année que la signature du CIR est en baisse, parmi les signataires non dispensés. Le parcours d’orientation vers l’emploi est donc respecté par l’État français, mais les démarches de recherche d’emploi ne le sont pas par les migrants étrangers.\nDe plus, selon l’indicateur 1.3, la part de signataires du CIR ayant accédé à un emploi n’est pas en hausse cette année, donc la part d’étrangers qui vient bénéficier des aides en France sans s’investir dans un emploi est constante, malgré les 350 millions d’euros alloués annuellement à l’accueil et l’intégration des étrangers primo‑arrivants. Toujours selon cet indicateur, de fausses informations sur la situation professionnelle étaient données en masse aux agents de l’OFII au point où certains indicateurs ont été supprimés cette année.\nEn conséquence, il est proposé de réduire de 10 % les crédits alloués à ces deux actions, qui ne sont manifestement pas dirigés vers les bonnes personnes."
+   ],
+   "statuts_inconnus": [],
+   "blocs_notion": "[{\"object\": \"block\", \"type\": \"heading_3\", \"heading_3\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Dispositif\"}}]}}, {\"object\": \"block\", \"type\": \"paragraph\", \"paragraph\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Modifier ainsi les crédits des programmes :\\n(en euros)\\nProgrammes\\nAutorisations d’engagement\\nCrédits de paiement\\n\\n+\\n-\\n+\\n-\\nImmigration et asile\\n\\nIntégration et accès à la nationalité française\\n\\n 36 094 959\\n\\n36 088 469 \\nTOTAL\\n\\n 36 094 959 \\n36 088 469 \\nSOLDE\\n - 36 094 959 \\n - 36 088 469\"}}]}}, {\"object\": \"block\", \"type\": \"heading_3\", \"heading_3\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Exposé sommaire\"}}]}}, {\"object\": \"block\", \"type\": \"paragraph\", \"paragraph\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Le présent amendement prévoit de minorer d’un montant de 36 094 959 euros en autorisations d’engagement, et de 36 088 469 euros en crédits de paiement, l’action n° 11 : « Accueil des étrangers primo arrivants » ainsi que pour l’action n° 12 : « Intégration des étrangers primo‑arrivants » du programme n° 104 : « Intégration et accès à la nationalité française ».\\nSelon l’indicateur 1.2, la part de signataires du contrat d’intégration républicaine ayant déclaré rechercher un emploi lors du premier entretien à l’OFII, inscrits à France Travail la même année que la signature du CIR est en baisse, parmi les signataires non dispensés. Le parcours d’orientation vers l’emploi est donc respecté par l’État français, mais les démarches de recherche d’emploi ne le sont pas par les migrants étrangers.\\nDe plus, selon l’indicateur 1.3, la part de signataires du CIR ayant accédé à un emploi n’est pas en hausse cette année, donc la part d’étrangers qui vient bénéficier des aides en France sans s’investir dans un emploi est constante, malgré les 350 millions d’euros alloués annuellement à l’accueil et l’intégration des étrangers primo‑arrivants. Toujours selon cet indicateur, de fausses informations sur la situation professionnelle étaient données en masse aux agents de l’OFII au point où certains indicateurs ont été supprimés cette année.\\nEn conséquence, il est proposé de réduire de 10 % les crédits alloués à ces deux actions, qui ne sont manifestement pas dirigés vers les bonnes personnes.\"}}]}}]",
+   "fil": "II-1822",
+   "parcours": "",
+   "notion_proprietes": "{\"title\": {\"title\": [{\"text\": {\"content\": \"Sénat · II-1822 · Article 58 (crédits de la mission) (État B)\"}}]}, \"cKIo\": {\"rich_text\": [{\"text\": {\"content\": \"SENAT-2026-2027-155-II-1822\"}}]}, \"V|zK\": {\"rich_text\": [{\"text\": {\"content\": \"II-1822\"}}]}, \"LYp=\": {\"select\": {\"name\": \"Séance publique\"}}, \"<>Iq\": {\"rich_text\": [{\"text\": {\"content\": \"Article 58 (crédits de la mission) (État B)\"}}]}, \"_\\\\gF\": {\"rich_text\": [{\"text\": {\"content\": \"M. BRAVI\"}}]}, \"vmP_\": {\"multi_select\": [{\"name\": \"CIR\"}]}, \"Dht]\": {\"select\": {\"name\": \"Exposé seul\"}}, \"rZHo\": {\"select\": {\"name\": \"En discussion\"}}, \"kP^I\": {\"url\": \"https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1822.html\"}, \"?agS\": {\"rich_text\": [{\"text\": {\"content\": \"II-1822\"}}]}, \"}MM@\": {\"rich_text\": [{\"text\": {\"content\": \"\"}}]}, \"kLqF\": {\"select\": {\"name\": \"PLF 2027\"}}, \"o>L;\": {\"select\": {\"name\": \"Sénat\"}}, \"OhVI\": {\"select\": {\"name\": \"1re lecture\"}}, \"iPRZ\": {\"date\": {\"start\": \"2026-11-28\"}}}",
+   "empreinte": "0aa27ed48a726bf87350f1209f4191f7",
+   "derniere_modif": "2026-12-02"
+  },
+  {
+   "uid": "SENAT-2026-2027-155-II-1823",
+   "texte": "PLF 2027",
+   "assemblee": "Sénat",
+   "lecture": "1re lecture",
+   "num_texte": "155",
+   "titre": "Sénat · II-1823 · Article 58 (crédits de la mission) (État B)",
+   "numero": "II-1823",
+   "instance": "Séance publique",
+   "article": "Article 58 (crédits de la mission) (État B)",
+   "auteurs": "M. BRAVI",
+   "groupe": null,
+   "dispositifs": [
+    "CIR"
+   ],
+   "portee": "Exposé seul",
+   "sort": "En discussion",
+   "date_depot": "2026-11-28",
+   "lien": "https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1823.html",
+   "dispositif_blocs": [
+    "Modifier ainsi les crédits des programmes :\n(en euros)\nProgrammes\nAutorisations d’engagement\nCrédits de paiement\n\n+\n-\n+\n-\nImmigration et asile\n\nIntégration et accès à la nationalité française\n\n 21 085 309 \n\n21 072 329 \nTOTAL\n\n 21 085 309 \n\n 21 072 329 \nSOLDE\n - 21 085 309\n- 21 072 329"
+   ],
+   "expose_blocs": [
+    "Le présent amendement prévoit de minorer d’un montant de 21 085 309 euros en autorisations d’engagement, et de 21 072 329 euros en crédits de paiement, l’action n° 12 : « Intégration des étrangers primo‑arrivants » du programme n° 104 : « Intégration et accès à la nationalité française ».\nCet amendement réduit de 20 % des crédits accordés à l’intégration des étrangers primo‑arrivants puisque, selon les données de la Direction générale des étrangers en France (IM n° 116, 9 avril 2025), « 80 % des primo‑arrivants soumis au CIR en signent un”.\nCes données n’ayant pas été mises à jour, on peut considérer qu’elles sont autant d’actualité que l’an passé.\nEn conséquence, il convient d’en déduire que 20 % des étrangers primo‑arrivants soumis au contrat d’intégration républicaine n’ont pas la volonté de s’intégrer, et donc que 20 % des crédits alloués à cette action sont mal fléchés."
+   ],
+   "statuts_inconnus": [],
+   "blocs_notion": "[{\"object\": \"block\", \"type\": \"heading_3\", \"heading_3\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Dispositif\"}}]}}, {\"object\": \"block\", \"type\": \"paragraph\", \"paragraph\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Modifier ainsi les crédits des programmes :\\n(en euros)\\nProgrammes\\nAutorisations d’engagement\\nCrédits de paiement\\n\\n+\\n-\\n+\\n-\\nImmigration et asile\\n\\nIntégration et accès à la nationalité française\\n\\n 21 085 309 \\n\\n21 072 329 \\nTOTAL\\n\\n 21 085 309 \\n\\n 21 072 329 \\nSOLDE\\n - 21 085 309\\n- 21 072 329\"}}]}}, {\"object\": \"block\", \"type\": \"heading_3\", \"heading_3\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Exposé sommaire\"}}]}}, {\"object\": \"block\", \"type\": \"paragraph\", \"paragraph\": {\"rich_text\": [{\"type\": \"text\", \"text\": {\"content\": \"Le présent amendement prévoit de minorer d’un montant de 21 085 309 euros en autorisations d’engagement, et de 21 072 329 euros en crédits de paiement, l’action n° 12 : « Intégration des étrangers primo‑arrivants » du programme n° 104 : « Intégration et accès à la nationalité française ».\\nCet amendement réduit de 20 % des crédits accordés à l’intégration des étrangers primo‑arrivants puisque, selon les données de la Direction générale des étrangers en France (IM n° 116, 9 avril 2025), « 80 % des primo‑arrivants soumis au CIR en signent un”.\\nCes données n’ayant pas été mises à jour, on peut considérer qu’elles sont autant d’actualité que l’an passé.\\nEn conséquence, il convient d’en déduire que 20 % des étrangers primo‑arrivants soumis au contrat d’intégration républicaine n’ont pas la volonté de s’intégrer, et donc que 20 % des crédits alloués à cette action sont mal fléchés.\"}}]}}]",
+   "fil": "II-1823",
+   "parcours": "",
+   "notion_proprietes": "{\"title\": {\"title\": [{\"text\": {\"content\": \"Sénat · II-1823 · Article 58 (crédits de la mission) (État B)\"}}]}, \"cKIo\": {\"rich_text\": [{\"text\": {\"content\": \"SENAT-2026-2027-155-II-1823\"}}]}, \"V|zK\": {\"rich_text\": [{\"text\": {\"content\": \"II-1823\"}}]}, \"LYp=\": {\"select\": {\"name\": \"Séance publique\"}}, \"<>Iq\": {\"rich_text\": [{\"text\": {\"content\": \"Article 58 (crédits de la mission) (État B)\"}}]}, \"_\\\\gF\": {\"rich_text\": [{\"text\": {\"content\": \"M. BRAVI\"}}]}, \"vmP_\": {\"multi_select\": [{\"name\": \"CIR\"}]}, \"Dht]\": {\"select\": {\"name\": \"Exposé seul\"}}, \"rZHo\": {\"select\": {\"name\": \"En discussion\"}}, \"kP^I\": {\"url\": \"https://www.senat.fr/amendements/2026-2027/155/Amdt_II-1823.html\"}, \"?agS\": {\"rich_text\": [{\"text\": {\"content\": \"II-1823\"}}]}, \"}MM@\": {\"rich_text\": [{\"text\": {\"content\": \"\"}}]}, \"kLqF\": {\"select\": {\"name\": \"PLF 2027\"}}, \"o>L;\": {\"select\": {\"name\": \"Sénat\"}}, \"OhVI\": {\"select\": {\"name\": \"1re lecture\"}}, \"iPRZ\": {\"date\": {\"start\": \"2026-11-28\"}}}",
+   "empreinte": "27cb0c320ef699d8fc551577fb04dff1",
+   "derniere_modif": "2026-12-02"
   }
  ]
 }
